@@ -49,8 +49,23 @@ export default function App(): React.ReactElement {
   return (
     <main style={{ maxWidth: '1400px', margin: '0 auto', padding: '2rem', fontFamily: 'system-ui, sans-serif', color: '#f3f4f6', backgroundColor: '#030712', minHeight: '100vh' }}>
       <header style={{ marginBottom: '3.5rem', textAlign: 'center' }}>
-        <h1 style={{ fontSize: '2.5rem', marginBottom: '0.5rem', color: '#f8fafc' }}>OpenAI Financial & Capital Landscape</h1>
-        <p style={{ color: '#64748b', fontSize: '1rem' }}>3D Interactive Visualizations & Deep Financial Narrative</p>
+        <h1 style={{ fontSize: '2.5rem', marginBottom: '0.5rem', color: '#f8fafc' }}>
+          OpenAI Financial & Capital Landscape
+        </h1>
+        <p style={{ color: '#64748b', fontSize: '1rem', marginBottom: '0.75rem' }}>
+          3D Interactive Visualizations & Deep Financial Narrative
+        </p>
+        <p style={{ color: '#475569', fontSize: '0.85rem', margin: 0 }}>
+          Analysis inspired by & credited to Ed Zitron's{' '}
+          <a
+            href="https://www.wheresyoured.at/"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ color: '#38bdf8', textDecoration: 'none', borderBottom: '1px dotted #38bdf8' }}
+          >
+            Where's Your Ed At
+          </a>
+        </p>
       </header>
 
       {/* Section 1 */}
@@ -60,7 +75,7 @@ export default function App(): React.ReactElement {
           <div style={{ minWidth: 0, width: '100%' }}>
             <OrgChartGraph />
           </div>
-          <NarrativePanel 
+          <NarrativePanel
             title="Structural Capital Web & Partner Constraints"
             paragraphs={[
               "OpenAI's operational model relies on a complex web connecting the Non-Profit board, the For-Profit LLC, and Microsoft's capital deployment vehicle. Unlike traditional tech firms, revenue returns are capped and strictly governed by specialized profit-share tiers.",
@@ -77,7 +92,7 @@ export default function App(): React.ReactElement {
           <div style={{ minWidth: 0, width: '100%' }}>
             <BurnGraph />
           </div>
-          <NarrativePanel 
+          <NarrativePanel
             title="Scaling Asynchrony & Cash Drain"
             paragraphs={[
               "While gross revenue continues to project upward, training and inference infrastructure costs scale at an exponential rate. Next-generation frontier model training run-rates outpace subscription ARR expansion.",
@@ -94,7 +109,7 @@ export default function App(): React.ReactElement {
           <div style={{ minWidth: 0, width: '100%' }}>
             <SubscriptionGraph />
           </div>
-          <NarrativePanel 
+          <NarrativePanel
             title="Unit Economic Margin Compression"
             paragraphs={[
               "The $20/month tier for ChatGPT Plus creates a persistent unit economics squeeze. As user prompts shift toward multi-modal inputs, extended reasoning chains (o1/o3-class models), and high-frequency agentic tasks, compute overhead per active subscriber explodes.",
@@ -111,7 +126,7 @@ export default function App(): React.ReactElement {
           <div style={{ minWidth: 0, width: '100%' }}>
             <CloudMatrixGraph />
           </div>
-          <NarrativePanel 
+          <NarrativePanel
             title="Multi-Cloud Liabilities & Vendor Diversification"
             paragraphs={[
               "To satisfy training demand beyond single-datacenter limits, OpenAI has diversified compute obligations across Microsoft Azure, Oracle Cloud Infrastructure (OCI), AWS, and Google Cloud TPU clusters.",
@@ -128,7 +143,7 @@ export default function App(): React.ReactElement {
           <div style={{ minWidth: 0, width: '100%' }}>
             <CompetitorGraph />
           </div>
-          <NarrativePanel 
+          <NarrativePanel
             title="Capital Efficiency & Public Liquidity Horizons"
             paragraphs={[
               "Comparing OpenAI and Anthropic highlights two distinct capital strategies leading into their target public liquidity windows. OpenAI targets massive $1T+ valuation metrics but carries an unmatched $100B+ annual capital burn trajectory.",
@@ -145,7 +160,7 @@ export default function App(): React.ReactElement {
           <div style={{ minWidth: 0, width: '100%' }}>
             <PowerGridAllocationChart />
           </div>
-          <NarrativePanel 
+          <NarrativePanel
             title="Infrastructure Power Scaling & XPU Capacity"
             paragraphs={[
               "As compute infrastructure expands from physical racks into raw gigawatt (GW) grid allocations, custom XPU capacity requirements surge across hyperscalers and frontier labs.",
@@ -162,7 +177,7 @@ export default function App(): React.ReactElement {
           <div style={{ minWidth: 0, width: '100%' }}>
             <RevenueConcentrationChart />
           </div>
-          <NarrativePanel 
+          <NarrativePanel
             title="Revenue Diversification & Account Concentration Risk"
             paragraphs={[
               "Single-customer revenue reliance presents a significant vulnerability for custom silicon suppliers. Over-reliance on anchor accounts leaves top-line financial performance exposed to individual client architectural shifts or capital expenditure pullbacks.",
@@ -179,7 +194,7 @@ export default function App(): React.ReactElement {
           <div style={{ minWidth: 0, width: '100%' }}>
             <CloudRevenueSplitChart />
           </div>
-          <NarrativePanel 
+          <NarrativePanel
             title="Cloud Hardware Absorption & Segment Mix Expansion"
             paragraphs={[
               "Cloud infrastructure hardware demand is steadily absorbing total corporate revenue share, expanding from $56.60B (63.30% of revenue) in FY2027 to $150.40B (82.60% of revenue) by FY2029.",
@@ -196,7 +211,7 @@ export default function App(): React.ReactElement {
           <div style={{ minWidth: 0, width: '100%' }}>
             <FrontierLabImpactChart />
           </div>
-          <NarrativePanel 
+          <NarrativePanel
             title="Frontier Lab Revenue Leverage & Concentration Delta"
             paragraphs={[
               "Frontier AI labs (such as OpenAI and Anthropic) act as primary catalysts driving parabolic growth in custom XPU and interconnect demand. Their aggregate volume accounts for hundreds of billions in incremental hardware spend.",
