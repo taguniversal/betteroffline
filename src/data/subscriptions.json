@@ -1,0 +1,42 @@
+[
+  {
+    "period": "2024 Peak",
+    "timelineIndex": 1,
+    "paidSubsM": 44.0,
+    "costPerQuery": 0.03,
+    "monthlyServingCostM": 220.0,
+    "label": "2024 Peak: 44M Paid Subs @ $0.03/query ($220M/mo Serving Cost)"
+  },
+  {
+    "period": "2025 Shift",
+    "timelineIndex": 2,
+    "paidSubsM": 32.0,
+    "costPerQuery": 0.025,
+    "monthlyServingCostM": 380.0,
+    "label": "2025: 32M Paid Subs (Free/Low-tier shift, serving costs grow)"
+  },
+  {
+    "period": "2026 Projection",
+    "timelineIndex": 3,
+    "paidSubsM": 21.0,
+    "costPerQuery": 0.02,
+    "monthlyServingCostM": 540.0,
+    "label": "2026: 21M Paid Subs (Tier cannibalization & enterprise shift)"
+  },
+  {
+    "period": "2027 Projection",
+    "timelineIndex": 4,
+    "paidSubsM": 14.0,
+    "costPerQuery": 0.018,
+    "monthlyServingCostM": 710.0,
+    "label": "2027: 14M Paid Subs vs $710M/mo Total Serving Footprint"
+  },
+  {
+    "period": "2028 Projection",
+    "timelineIndex": 5,
+    "paidSubsM": 9.0,
+    "costPerQuery": 0.015,
+    "monthlyServingCostM": 950.0,
+    "label": "2028 Target: 9M Premium Subs ($950M/mo Serving Infrastructure)"
+  }
+]

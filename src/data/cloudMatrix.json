@@ -1,0 +1,21 @@
+[
+  { "period": "2024", "provider": "Microsoft Azure", "amountB": 12.0, "label": "2024 Azure: $12B Primary Compute & Revenue Share" },
+  { "period": "2024", "provider": "Oracle Cloud", "amountB": 1.5, "label": "2024 OCI: $1.5B Initial Capacity Agreements" },
+  { "period": "2024", "provider": "AWS", "amountB": 0.5, "label": "2024 AWS: $0.5B Secondary Capacity" },
+  { "period": "2024", "provider": "Google Cloud", "amountB": 0.5, "label": "2024 Google: $0.5B TPU/Cluster Access" },
+
+  { "period": "2025", "provider": "Microsoft Azure", "amountB": 35.0, "label": "2025 Azure: $35B Scale-up Commitment" },
+  { "period": "2025", "provider": "Oracle Cloud", "amountB": 8.0, "label": "2025 OCI: $8B Expansion" },
+  { "period": "2025", "provider": "AWS", "amountB": 2.5, "label": "2025 AWS: $2.5B Burst Capacity" },
+  { "period": "2025", "provider": "Google Cloud", "amountB": 2.0, "label": "2025 Google: $2B TPU Cluster Reservations" },
+
+  { "period": "2026", "provider": "Microsoft Azure", "amountB": 65.0, "label": "2026 Azure: $65B Estimated Annual Capacity Pool" },
+  { "period": "2026", "provider": "Oracle Cloud", "amountB": 18.0, "label": "2026 OCI: $18B Stated Multi-Year Contract" },
+  { "period": "2026", "provider": "AWS", "amountB": 6.0, "label": "2026 AWS: $6B Multi-Cloud Provisioning" },
+  { "period": "2026", "provider": "Google Cloud", "amountB": 5.0, "label": "2026 Google: $5B Enterprise TPU Commitments" },
+
+  { "period": "2027 Proj.", "provider": "Microsoft Azure", "amountB": 90.0, "label": "2027 Azure: $90B Shared Liabilities" },
+  { "period": "2027 Proj.", "provider": "Oracle Cloud", "amountB": 32.0, "label": "2027 OCI: $32B Dedicated Data Center Obligations" },
+  { "period": "2027 Proj.", "provider": "AWS", "amountB": 12.0, "label": "2027 AWS: $12B Overflow Cloud Footprint" },
+  { "period": "2027 Proj.", "provider": "Google Cloud", "amountB": 12.0, "label": "2027 Google: $12B Compute Infrastructure Contracts" }
+]

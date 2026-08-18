@@ -1,0 +1,82 @@
+[
+  {
+    "lab": "OpenAI",
+    "period": "2024 Base",
+    "valuationB": 157.0,
+    "annualCapitalNeedB": 8.5,
+    "runwayDeficitB": -12.0,
+    "label": "OpenAI 2024: $157B Valuation | $8.5B/yr Burn"
+  },
+  {
+    "lab": "OpenAI",
+    "period": "2025 Current",
+    "valuationB": 300.0,
+    "annualCapitalNeedB": 20.9,
+    "runwayDeficitB": -32.9,
+    "label": "OpenAI 2025: $300B Target Valuation | $20.9B Operating Loss"
+  },
+  {
+    "lab": "OpenAI",
+    "period": "2026 Run-Rate",
+    "valuationB": 500.0,
+    "annualCapitalNeedB": 48.4,
+    "runwayDeficitB": -81.3,
+    "label": "OpenAI 2026: $500B Pre-IPO Target | $48.4B Run-Rate Burn"
+  },
+  {
+    "lab": "OpenAI",
+    "period": "2027 IPO Window",
+    "valuationB": 850.0,
+    "annualCapitalNeedB": 146.0,
+    "runwayDeficitB": -227.3,
+    "label": "OpenAI 2027: $850B Target | $146B Cloud Commitments Due"
+  },
+  {
+    "lab": "OpenAI",
+    "period": "2028 Target",
+    "valuationB": 1500.0,
+    "annualCapitalNeedB": 210.0,
+    "runwayDeficitB": -437.3,
+    "label": "OpenAI 2028: $1.5T Target | Needs $200B/yr VC/Debt Injections"
+  },
+  {
+    "lab": "Anthropic",
+    "period": "2024 Base",
+    "valuationB": 18.0,
+    "annualCapitalNeedB": 2.8,
+    "runwayDeficitB": -4.2,
+    "label": "Anthropic 2024: $18B Valuation | $2.8B/yr Compute Spend"
+  },
+  {
+    "lab": "Anthropic",
+    "period": "2025 Current",
+    "valuationB": 60.0,
+    "annualCapitalNeedB": 6.5,
+    "runwayDeficitB": -10.7,
+    "label": "Anthropic 2025: $60B Valuation | AWS/Google Backing"
+  },
+  {
+    "lab": "Anthropic",
+    "period": "2026 Run-Rate",
+    "valuationB": 180.0,
+    "annualCapitalNeedB": 14.0,
+    "runwayDeficitB": -24.7,
+    "label": "Anthropic 2026: $180B Target | Accelerated Enterprise Capture"
+  },
+  {
+    "lab": "Anthropic",
+    "period": "2027 IPO Window",
+    "valuationB": 450.0,
+    "annualCapitalNeedB": 28.0,
+    "runwayDeficitB": -52.7,
+    "label": "Anthropic 2027: $450B Pre-IPO Target | Lower Burn Capital Profile"
+  },
+  {
+    "lab": "Anthropic",
+    "period": "2028 Target",
+    "valuationB": 1000.0,
+    "annualCapitalNeedB": 45.0,
+    "runwayDeficitB": -97.7,
+    "label": "Anthropic 2028: $1T Target | Stronger Enterprise Unit Economics"
+  }
+]

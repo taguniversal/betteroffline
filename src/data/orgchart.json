@@ -1,0 +1,31 @@
+{
+  "nodes": [
+    { "id": "OpenAI", "type": "AI Lab", "group": 1, "val": 35 },
+    { "id": "Anthropic", "type": "AI Lab", "group": 1, "val": 25 },
+    
+    { "id": "Microsoft Azure", "type": "Cloud / Compute Vendor", "group": 2, "val": 30 },
+    { "id": "Oracle Cloud", "type": "Cloud / Compute Vendor", "group": 2, "val": 22 },
+    { "id": "AWS (Amazon)", "type": "Cloud / Compute Vendor", "group": 2, "val": 20 },
+    { "id": "Google Cloud / TPUs", "type": "Cloud / Compute Vendor", "group": 2, "val": 20 },
+    
+    { "id": "SoftBank", "type": "Strategic Investor", "group": 3, "val": 16 },
+    { "id": "Venture Capital Consortium", "type": "Equity Capital", "group": 3, "val": 18 },
+    { "id": "Private Credit & Debt Markets", "type": "Debt Capital", "group": 3, "val": 18 },
+    { "id": "Public IPO Markets", "type": "Liquidity Exit Target", "group": 4, "val": 22 }
+  ],
+  "links": [
+    { "source": "OpenAI", "target": "Microsoft Azure", "relationship": "70% FY26 AI Rev Dependency & $146B Cloud Pool Share", "value": 9 },
+    { "source": "OpenAI", "target": "Oracle Cloud", "relationship": "Multi-Billion Direct Infrastructure Obligation", "value": 6 },
+    { "source": "OpenAI", "target": "AWS (Amazon)", "relationship": "Secondary Compute Capacity Agreements", "value": 5 },
+    { "source": "OpenAI", "target": "Google Cloud / TPUs", "relationship": "Reserved Training & Inference Agreements", "value": 5 },
+    
+    { "source": "SoftBank", "target": "OpenAI", "relationship": "$862M Direct Revenue Injection (2025)", "value": 5 },
+    { "source": "Venture Capital Consortium", "target": "OpenAI", "relationship": "Ongoing Annual Equity Funding ($100B-$200B/yr Needed)", "value": 8 },
+    { "source": "Private Credit & Debt Markets", "target": "OpenAI", "relationship": "High-Yield Debt & Credit Facility Commitments", "value": 7 },
+    
+    { "source": "OpenAI", "target": "Microsoft Azure", "relationship": "$800B+ Aggregate Cloud Commitments Due by 2030", "value": 10 },
+    { "source": "Anthropic", "target": "AWS (Amazon)", "relationship": "Primary Infrastructure & Capital Partner", "value": 7 },
+    { "source": "Anthropic", "target": "Public IPO Markets", "relationship": "Pre-IPO Liquidity Push ($2T Valuation Targets)", "value": 7 },
+    { "source": "OpenAI", "target": "Public IPO Markets", "relationship": "Targeted 2027 IPO / Capital Liquidity Window", "value": 8 }
+  ]
+}

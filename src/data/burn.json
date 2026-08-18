@@ -1,0 +1,50 @@
+[
+  {
+    "period": "2024 Actuals",
+    "timelineIndex": 1,
+    "revenue": 3.7,
+    "computeBurn": 5.2,
+    "netLoss": -1.5,
+    "label": "2024: $3.7B Revenue vs $5.2B Compute Spend"
+  },
+  {
+    "period": "2025 Audited",
+    "timelineIndex": 2,
+    "revenue": 13.07,
+    "computeBurn": 20.92,
+    "netLoss": -20.92,
+    "label": "2025 Actuals: $13.07B Revenue vs $20.92B Operating Loss"
+  },
+  {
+    "period": "Q1 2026 Run Rate",
+    "timelineIndex": 3,
+    "revenue": 22.8,
+    "computeBurn": 48.4,
+    "netLoss": -25.6,
+    "label": "Q1 2026 Run-Rate: $5.7B Rev/Qtr ($22.8B ARR) vs $12.1B Compute Burn"
+  },
+  {
+    "period": "Aug 2026 Run Rate",
+    "timelineIndex": 4,
+    "revenue": 40.0,
+    "computeBurn": 65.0,
+    "netLoss": -25.0,
+    "label": "August 2026: $40B Revenue Run-Rate vs $65B Estimated Burn"
+  },
+  {
+    "period": "2027 Obligations",
+    "timelineIndex": 5,
+    "revenue": 75.0,
+    "computeBurn": 146.0,
+    "netLoss": -71.0,
+    "label": "2027 Projections: $146B Multi-Cloud Commitments Due (Oracle/MSFT/AWS/Google)"
+  },
+  {
+    "period": "2030 Obligations",
+    "timelineIndex": 6,
+    "revenue": 215.0,
+    "computeBurn": 800.0,
+    "netLoss": -585.0,
+    "label": "2030 Target: $215B Projected Revenue vs $800B+ Cumulative Compute Obligations"
+  }
+]
