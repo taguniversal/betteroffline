@@ -6,6 +6,8 @@ import CloudMatrixGraph from './components/CloudMatrixGraph';
 import CompetitorGraph from './components/CompetitorGraph';
 import PowerGridAllocationChart from './components/PowerGridAllocationChart';
 import RevenueConcentrationChart from './components/RevenueConcentrationChart';
+import CloudRevenueSplitChart from './components/CloudRevenueSplitChart';
+import FrontierLabImpactChart from './components/FrontierLabImpactChart';
 
 const NarrativePanel: React.FC<{ title: string; paragraphs: string[] }> = ({ title, paragraphs }) => (
   <div style={{
@@ -165,6 +167,40 @@ export default function App(): React.ReactElement {
             paragraphs={[
               "Single-customer revenue reliance presents a significant vulnerability for custom silicon suppliers. Over-reliance on anchor accounts leaves top-line financial performance exposed to individual client architectural shifts or capital expenditure pullbacks.",
               "The concentration curve illustrates a structural transition: anchor customer revenue share compresses from 71% down to 36%, offset by rapid expansion across secondary hyperscale accounts (Customer B at 26% and Customer C at 10%)."
+            ]}
+          />
+        </SectionGrid>
+      </section>
+
+      {/* Section 8 */}
+      <section style={{ marginBottom: '4rem' }}>
+        <h2 style={{ fontSize: '1.4rem', marginBottom: '1.25rem', color: '#e2e8f0' }}>8. Cloud Revenue Forecast vs. Core Services Split</h2>
+        <SectionGrid>
+          <div style={{ minWidth: 0, width: '100%' }}>
+            <CloudRevenueSplitChart />
+          </div>
+          <NarrativePanel 
+            title="Cloud Hardware Absorption & Segment Mix Expansion"
+            paragraphs={[
+              "Cloud infrastructure hardware demand is steadily absorbing total corporate revenue share, expanding from $56.60B (63.30% of revenue) in FY2027 to $150.40B (82.60% of revenue) by FY2029.",
+              "While core software licenses and enterprise services maintain steady baseline revenue ($31B–$32B range), the hyper-growth of XPU silicon and optical networking fabrics reshapes the long-term margin profile of semiconductor suppliers."
+            ]}
+          />
+        </SectionGrid>
+      </section>
+
+      {/* Section 9 */}
+      <section style={{ marginBottom: '4rem' }}>
+        <h2 style={{ fontSize: '1.4rem', marginBottom: '1.25rem', color: '#e2e8f0' }}>9. Frontier AI Lab Model Impact Trajectory</h2>
+        <SectionGrid>
+          <div style={{ minWidth: 0, width: '100%' }}>
+            <FrontierLabImpactChart />
+          </div>
+          <NarrativePanel 
+            title="Frontier Lab Revenue Leverage & Concentration Delta"
+            paragraphs={[
+              "Frontier AI labs (such as OpenAI and Anthropic) act as primary catalysts driving parabolic growth in custom XPU and interconnect demand. Their aggregate volume accounts for hundreds of billions in incremental hardware spend.",
+              "Stripping frontier lab deployments out reveals a conservative baseline ($173.60B by 2029 vs $973.60B headline total). This massive delta underscores how heavily overall silicon supply chain valuations hinge on sustained frontier lab model training and inference scaling."
             ]}
           />
         </SectionGrid>
