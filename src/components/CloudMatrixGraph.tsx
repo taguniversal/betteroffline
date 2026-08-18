@@ -12,7 +12,6 @@ interface MatrixDataPoint {
 export default function CloudMatrixGraph(): React.ReactElement {
   const typedData = matrixData as MatrixDataPoint[];
 
-  const periods = Array.from(new Set(typedData.map((d) => d.period)));
   const providers = ['Microsoft Azure', 'Oracle Cloud', 'AWS', 'Google Cloud'];
 
   // Provider colors
